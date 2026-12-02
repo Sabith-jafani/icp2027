@@ -100,3 +100,20 @@ footer p{margin:0;max-width:60ch;color:#e3e3e3;font-size:.95rem}
 .venue h3{color:var(--blue)}
 footer .flogo{display:block;height:96px;width:auto;max-width:100%;justify-self:start}
 @media (max-width:860px){footer .flogo{height:76px}}
+/* Hamburger menu */
+.burger{display:none;flex-direction:column;justify-content:center;gap:6px;width:46px;height:46px;padding:0 10px;background:#fff;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+.burger span{display:block;height:3px;background:var(--ink);transition:transform .25s,opacity .2s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(9px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+.nav-reg{display:none}
+@media (max-width:760px){
+html{scroll-padding-top:calc(78px + env(safe-area-inset-top,0px))}
+.bar{position:relative;flex-wrap:nowrap;justify-content:space-between;gap:12px;padding:10px 16px}
+.bar>.btn{display:none}
+.burger{display:flex}
+nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;margin:0;width:auto;overflow:visible;background:#fff;border-bottom:3px solid var(--ink);padding:8px 16px 20px;box-shadow:0 12px 24px rgba(0,0,0,.12)}
+nav.open{display:flex}
+nav a{padding:16px 0;border-bottom:1px solid var(--line);font-family:"Video Bold","Video","Chakra Petch",sans-serif;font-weight:700;text-transform:uppercase;font-size:1.05rem}
+nav a.nav-reg{display:block;margin-top:18px;padding:14px 22px;text-align:center;border:2px solid var(--ink);color:#fff;font-size:15px}
+}
