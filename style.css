@@ -25,7 +25,7 @@ nav a:hover{color:var(--blue)}
 .btn{display:inline-block;background:var(--blue);color:#fff;padding:12px 22px;font:700 15px "Video Bold","Video","Chakra Petch",sans-serif;text-transform:uppercase;text-decoration:none;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);cursor:pointer;transition:transform .12s,box-shadow .12s}
 .btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
 .btn.alt{background:#fff;color:var(--ink)}
-.hero{position:relative;overflow:hidden;background:var(--mist)}
+.hero{position:relative;overflow:visible;background:var(--mist)}
 .hero .wrap{position:relative;padding:60px 20px 56px}
 .orglogo{display:block;height:clamp(44px,7vw,72px);width:auto;max-width:100%;margin-bottom:26px}
 .org{font-size:1rem;max-width:44ch;margin-bottom:46px}
@@ -35,10 +35,9 @@ nav a:hover{color:var(--blue)}
 .hero p.lead{margin-top:26px;color:#3d3d3d}
 .cta{display:flex;flex-wrap:wrap;gap:18px;margin-top:28px}
 .band{background:var(--orange);border-top:7px solid var(--red)}
-.band .wrap{display:grid;grid-template-columns:1.3fr 1fr;align-items:end;gap:20px;padding:44px 20px 0}
-.big{color:var(--red);text-shadow:4px 4px 0 var(--ink);font-size:clamp(2.2rem,7.4vw,5rem);padding-bottom:40px;line-height:1}
+.band .wrap{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:20px;padding:44px 20px}.big{color:var(--red);text-shadow:4px 4px 0 var(--ink);font-size:clamp(2.2rem,7.4vw,5rem);padding-bottom:0px;line-height:1}
 .band small{display:block;font:500 1rem/1.5 "Neulis Alt","Outfit",sans-serif;text-transform:none;color:var(--ink);text-shadow:none;margin-top:18px;max-width:40ch}
-.band .podium{display:block;width:min(100%,300px);height:auto;justify-self:end}
+.band .podium{display:block;height:280px;width:auto;max-width:100%;justify-self:end;align-self:center}
 .three{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .card{background:#fff;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:24px;border-top-width:9px}
 .card.b{border-top-color:var(--blue)}.card.r{border-top-color:var(--red)}.card.o{border-top-color:var(--orange)}
@@ -117,3 +116,11 @@ nav.open{display:flex}
 nav a{padding:16px 0;border-bottom:1px solid var(--line);font-family:"Video Bold","Video","Chakra Petch",sans-serif;font-weight:700;text-transform:uppercase;font-size:1.05rem}
 nav a.nav-reg{display:block;margin-top:18px;padding:14px 22px;text-align:center;border:2px solid var(--ink);color:#fff;font-size:15px}
 }
+/* Countdown + sand clock */
+.band{--clock-h:360px;--clock-over:60px}
+.band .count{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.band .num{font-family:"Video Bold","Video","Chakra Petch",sans-serif;font-weight:700;font-size:clamp(6rem,20vw,12rem);line-height:.9;color:var(--red);text-shadow:6px 6px 0 var(--ink)}
+.band .num.txt{font-size:clamp(3rem,10vw,6rem)}
+.band .lbl{font-family:"Neulis Alt","Outfit",system-ui,sans-serif;font-weight:600;font-size:clamp(1.4rem,3.6vw,3rem);line-height:0;color:var(--ink)}
+.band .podium{display:block;position:relative;z-index:2;height:var(--clock-h);width:auto;max-width:100%;margin:calc(var(--clock-over)*-1) 0;justify-self:end;align-self:center}
+@media (max-width:760px){.band{--clock-h:240px;--clock-over:30px}.band .podium{justify-self:center}.band .num{font-size:clamp(5rem,28vw,8rem)}}

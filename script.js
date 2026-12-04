@@ -59,3 +59,16 @@ document.addEventListener("click",function(e){if(!e.target.closest(".bar"))set(f
 document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false)});
 window.addEventListener("resize",function(){if(innerWidth>760)set(false)});
 })();
+(function(){
+var n=document.getElementById("dc"),l=document.getElementById("dl");
+if(!n||!l)return;
+var day=864e5;
+function put(a,b){n.textContent=a;n.className=/^\d+$/.test(a)?"num":"num txt";l.textContent=b}
+function upd(){
+var now=Date.now();
+if(now<t0){var d=Math.ceil((t0-now)/day);put(String(d),d===1?"Day to go":"Days to go")}
+else if(now<t0+2*day){put("Live","The conference is on now")}
+else{put("Thanks","for joining us")}
+}
+upd();setInterval(upd,60000);
+})();
