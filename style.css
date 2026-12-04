@@ -123,4 +123,4 @@ nav a.nav-reg{display:block;margin-top:18px;padding:14px 22px;text-align:center;
 .band .num.txt{font-size:clamp(3rem,10vw,6rem)}
 .band .lbl{font-family:"Neulis Alt","Outfit",system-ui,sans-serif;font-weight:600;font-size:clamp(2.2rem,4.6vw,3.5rem);line-height:0;white-space:nowrap;color:var(--ink)}
 .band .podium{display:block;position:relative;z-index:2;height:var(--clock-h);width:auto;max-width:100%;margin:calc(var(--clock-over)*-1) 0;justify-self:end;align-self:center}
-@media (max-width:760px){.band{--clock-h:345px;--clock-over:74px}.band .count{flex-direction:column;align-items:flex-start;gap:8px}.band .num{font-size:clamp(5rem,36vw,9rem)}}
+@media (max-width:760px){.band{--clock-h:345px}.band .count{flex-direction:column;align-items:center;gap:18px;padding-left:12px}.band .num{font-size:clamp(5rem,36vw,9rem)}.band .podium{max-width:none;min-width:0;margin:-60px -12px -90px 0}}
