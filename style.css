@@ -198,3 +198,13 @@ nav a.nav-reg{display:block;margin-top:18px;padding:14px 22px;text-align:center;
 .gd h4{margin:22px 0 6px;font-family:"Video Bold","Video","Chakra Petch",sans-serif;font-size:.95rem;letter-spacing:.04em;text-transform:uppercase;color:var(--blue)}
 .gd ul{margin:0;padding-left:1.2em;color:#3d3d3d}
 .gd li{margin-bottom:6px;max-width:68ch}
+/* Sub-themes list */
+.cfp{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:start}
+ul.themes{margin:0;padding:0;list-style:none;counter-reset:t}
+ul.themes li{counter-increment:t;display:flex;gap:14px;align-items:flex-start;margin:0;padding:13px 0;border-bottom:1px solid var(--line);line-height:1.4}
+ul.themes li:last-child{border-bottom:0}
+ul.themes li::before{content:counter(t);flex:none;width:30px;height:30px;display:grid;place-items:center;background:var(--blue);color:#fff;font:700 .85rem/1 "Video Bold","Video","Chakra Petch",sans-serif}
+ul.themes li:nth-child(4n+2)::before{background:var(--orange);color:var(--ink)}
+ul.themes li:nth-child(4n+3)::before{background:var(--red)}
+ul.themes li:nth-child(4n+4)::before{background:#8ccf2e;color:var(--ink)}
+@media (max-width:860px){.cfp{grid-template-columns:1fr}}
