@@ -1,7 +1,7 @@
 var START="2027-01-22T00:00:00+05:30";
 var t0=new Date(START).getTime();
 (function(){
-    var SEL=".card,.sp div,.day,.row,.sec h2,.two>div,details,.lead,.empty,.tbl";
+var SEL=".card,.sp div,.day,.row,.sec h2,.two>div,details,.lead,.empty,.tbl,.tl,.sub-h,.themes li";
 var io=null;
 if("IntersectionObserver" in window&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
 io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:0.12,rootMargin:"0px 0px -6% 0px"});
@@ -46,5 +46,15 @@ for(var i=0;i<t.length;i++){
 t[i].addEventListener("click",function(){
 this.setAttribute("aria-pressed",this.getAttribute("aria-pressed")==="true"?"false":"true");
 });
+}
+})();
+(function(){
+var li=document.querySelectorAll("#tl li");
+if(!li.length)return;
+var found=false,now=Date.now();
+for(var i=0;i<li.length;i++){
+var end=new Date(li[i].getAttribute("data-date")+"T23:59:59+05:30").getTime();
+if(end<now){li[i].classList.add("done")}
+else if(!found){li[i].classList.add("next");found=true}
 }
 })();
