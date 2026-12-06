@@ -1,7 +1,7 @@
 var START="2027-01-22T00:00:00+05:30";
 var t0=new Date(START).getTime();
 (function(){
-    var SEL=".card,.sp div,.day,.row,.sec h2,.two>div,details,.lead,.empty"; 
+    var SEL=".card,.sp div,.day,.row,.sec h2,.two>div,details,.lead,.empty,.tbl";
 var io=null;
 if("IntersectionObserver" in window&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
 io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:0.12,rootMargin:"0px 0px -6% 0px"});
