@@ -228,3 +228,4 @@ ul.themes li:nth-child(4n+4)::before{background:#8ccf2e;color:var(--ink)}
 .tl-list li::after{top:24px;left:8px;right:auto;width:4px;height:calc(100% - 22px)}
 ul.themes{grid-template-columns:1fr}
 }
+.tl-list li.ext .tl-d::after{content:"Extended";margin-left:8px;padding:2px 7px;background:var(--orange);color:var(--ink);font:700 .6rem/1.2 "Video Bold","Video","Chakra Petch",sans-serif;letter-spacing:.06em;text-transform:uppercase;vertical-align:middle}
