@@ -69,6 +69,11 @@ nav a:hover{color:var(--blue)}
 .sp div{aspect-ratio:4/5;background:#fff;border:2px dashed var(--ink);display:flex;flex-direction:column;justify-content:flex-end;padding:18px}
 .sp b{font:700 3.4rem/1 "Video Bold","Video","Chakra Petch",sans-serif;color:transparent;-webkit-text-stroke:2px var(--blue)}
 .sp span{font-size:.95rem;margin-top:8px}
+/* Speaker posters */
+.sp.posters{gap:28px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.sp .spk{aspect-ratio:3/4;display:block;padding:0;overflow:hidden;background:#fff;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);transition:box-shadow .15s}
+.sp .spk:hover{box-shadow:10px 10px 0 var(--blue)}
+.spk img{display:block;width:100%;height:100%;object-fit:cover}
 .two{display:grid;gap:36px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
 .two h3{font-size:1.2rem;margin-bottom:14px;color:var(--blue)}
 .two ul{margin:0;padding-left:1.2em}.two li{margin-bottom:8px}
