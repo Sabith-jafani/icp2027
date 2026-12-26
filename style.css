@@ -241,3 +241,10 @@ ul.themes{grid-template-columns:1fr}
 .card ol{margin:0;padding-left:1.3em;color:#3d3d3d;font-size:.98rem}
 .card li{margin-bottom:6px}
 .card ol+p,.card p+ol{margin-top:8px}
+/* Speaker posters: swipe sideways on mobile */
+@media (max-width:760px){
+.sp.posters{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -20px;padding:4px 20px 16px;scroll-padding-left:20px}
+.sp.posters::-webkit-scrollbar{display:none}
+.sp.posters .spk{flex:0 0 78%;max-width:320px;scroll-snap-align:start}
+.sp.posters .spk.reveal{opacity:1;transform:none}
+}
